@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, Sun, Moon } from 'lucide-react';
 
-const MobileNav = ({ links, hireMe }) => {
+const MobileNav = ({ links, isDark, onToggleTheme }) => {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
@@ -19,11 +19,11 @@ const MobileNav = ({ links, hireMe }) => {
   return (
     <>
       <button
-        className="mobile-menu-btn"
+        className="mobile-toggle"
         onClick={() => setOpen(true)}
         aria-label="Open menu"
       >
-        <Menu size={22} />
+        <Menu size={20} />
       </button>
 
       {open && (
@@ -33,30 +33,28 @@ const MobileNav = ({ links, hireMe }) => {
             onClick={() => setOpen(false)}
             aria-label="Close menu"
           >
-            <X size={24} />
+            <X size={22} />
           </button>
 
-          <div className="mobile-nav-content">
+          <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.25rem' }}>
+            <button
+              className="mobile-nav-theme"
+              onClick={() => { onToggleTheme(); setOpen(false); }}
+              aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+            >
+              {isDark ? <Sun size={16} /> : <Moon size={16} />}
+              {isDark ? 'Light Mode' : 'Dark Mode'}
+            </button>
+
             {links.map((link) => (
               <button
                 key={link.id}
                 className="mobile-nav-link"
                 onClick={() => handleClick(link.id)}
               >
-                <span className="mobile-nav-num">{link.num}</span>
                 {link.label}
               </button>
             ))}
-
-            <a
-              className="mobile-nav-cta"
-              href="#contact"
-              onClick={() => setOpen(false)}
-            >
-              {hireMe}
-            </a>
-
-            <div className="mobile-nav-footer">@athulmenondev</div>
           </div>
         </div>
       )}

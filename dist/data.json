@@ -1,0 +1,287 @@
+{
+  "nav": {
+    "prompt": "~$",
+    "name": "athul_menon",
+    "links": [
+      { "id": "work", "num": "01.", "label": "Work" },
+      { "id": "about", "num": "02.", "label": "About" },
+      { "id": "services", "num": "03.", "label": "Services" },
+      { "id": "contact", "num": "04.", "label": "Contact" }
+    ],
+    "hireMe": "Hire Me →"
+  },
+  "hero": {
+    "badge": "available for opportunities",
+    "titleParts": [
+      "I build,   ",
+      "I break,   ",
+      "I fix,",
+      "Repeat."
+    ],
+    "tagline": {
+      "comment": "// Fullstack Developer · Kerala, India",
+      "codeLine1": "const stack = [\"MongoDB\", \"Express\", \"React\", \"Node.js\"];",
+      "codeLine2": "buildThingsThat(\"scale\" + \"delight\" + \"solves\" + \"problems\");"
+    },
+    "buttons": [
+      { "label": "View Works", "target": "work", "primary": true },
+      { "label": "Get in Touch", "target": "contact", "primary": false }
+    ],
+    "stack": [
+      "React", "Node", "JavaScript", "HTML/CSS", "Tailwind", "Git", "Linux"
+    ],
+    "codeWindow": {
+      "title": "portfolio.json",
+      "lines": [
+        "// about me",
+        "const Athul = () => {",
+        "  return (",
+        "    <Developer",
+        "      role=\"Fullstack\"",
+        "      based=\"Kerala, IN\"",
+        "      loves=\"Linux\"",
+        "      open=\"to work\"",
+        "    />",
+        "  );",
+        "};",
+        "",
+        "export default Athul;"
+      ]
+    }
+  },
+  "marquee": [
+    "JavaScript", "Python", "Java", "C++", "HTML", "CSS", "React", "Next.js", "Git", "Linux", "TailwindCSS"
+  ],
+  "activity": {
+    "eyebrow": "GitHub Activity",
+    "heading": "Shipping <em style=\"font-style:italic;color:var(--ink-muted)\">daily.</em>",
+    "link": {
+      "label": "github.com/athulmenondev ↗",
+      "url": "https://github.com/athulmenondev"
+    },
+    "stats": [
+      { "num": "150+", "label": "Contributions" },
+      { "num": "20", "label": "Repos" },
+      { "num": "-", "label": "Experience Yrs" }
+    ]
+  },
+  "work": {
+    "eyebrow": "Selected Work",
+    "heading": "Featured Projects",
+    "dateRange": "2023 – Present",
+    "featured": {
+      "year": "2026",
+      "tag": "AI Security / DLP",
+      "color": "#10B981",
+      "title": "PhishGuard",
+      "role": "Full-Stack & Machine Learning Developer",
+      "desc": "In an era where social engineering and accidental data exposure are leading causes of security breaches, PhishGuard acts as an active, contextual layer of defense living directly inside the user's email workflow — protecting against incoming phishing attacks and preventing outgoing confidential data leaks in real-time.",
+      "longDesc": "A machine learning-backed browser extension that automatically extracts and analyses email content and sender metadata. Incoming text is cleaned, normalised, and transformed via TF-IDF vectorisation before being evaluated by a customised Random Forest classifier — delivering an immediate security verdict and confidence score via a glassmorphism-styled React interface inside the browser.",
+      "tech": ["React", "SCSS", "Python", "Flask", "Scikit-learn", "Random Forest", "TF-IDF", "Chrome Extension APIs"],
+      "stats": [
+        { "num": "Real-Time", "label": "Threat Detection" },
+        { "num": "Dual", "label": "Model Architecture" },
+        { "num": "DLP", "label": "Outgoing Guard" },
+        { "num": "ML", "label": "Powered" }
+      ],
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/athulmenondev/epds", "primary": true }
+      ],
+      "image": "/assets/epds.png",
+      "urlName": "https://epds-v1.vercel.app/",
+      "highlights": [
+        "Real-Time phishing probability scoring via Flask REST API + Scikit-learn",
+        "Data Loss Prevention — monitors outgoing compose windows for sensitive leaks",
+        "Dual-engine: Sender Analysis (spoofed domains) + Content Analysis (NLP signals)",
+        "Glassmorphism React UI with dark-mode aesthetics, non-intrusive security alerts"
+      ]
+    },
+    "projects": [
+      {
+        "num": "02",
+        "tag": "CTF Platform",
+        "tagColors": "purple",
+        "year": "2026",
+        "color": "#6B4CFF",
+        "title": "Mini-CTF Platform",
+        "desc": "A premium, high-performance event platform for conducting Capture-the-Flag competitions. Features a cyber-elite interactive UI, real-time leaderboard, automated flag-scoring engine and single-event registration — built end-to-end.",
+        "tech": ["React", "Node.js", "MongoDB Atlas", "Supabase", "Tailwind CSS"],
+        "image": "/assets/introtoctf.png",
+        "links": [
+          { "label": "Live Demo", "url": "https://introtoctf.vercel.app", "primary": true },
+          { "label": "GitHub", "url": "https://github.com/athulmenondev/introtoctf", "primary": false }
+        ]
+      },
+      {
+        "num": "03",
+        "tag": "AI / ML",
+        "tagColors": "green",
+        "year": "2025",
+        "color": "#10B981",
+        "title": "AI Project Manager",
+        "desc": "Autonomous project assistant powered by Generative AI. Breaks down goals, assigns tasks, tracks progress and generates weekly reports via a Flask API.",
+        "tech": ["Python", "Flask", "Firebase", "Generative AI"],
+        "image": "/assets/springpath.png",
+        "links": [
+          { "label": "GitHub", "url": "https://github.com/athulmenondev/SpringPath", "primary": true }
+        ]
+      },
+      {
+        "num": "04",
+        "tag": "Frontend",
+        "tagColors": "purple",
+        "year": "2024",
+        "color": "#6B4CFF",
+        "title": "Solasta Tech Fest",
+        "desc": "Event management website for the annual CS-department tech fest. Handles registration, live result updates and 500+ concurrent visitors.",
+        "tech": ["React", "Next.js", "Tailwind CSS"],
+        "image": "/assets/solasta.jpg",
+        "links": [
+          { "label": "Live Demo", "url": "https://solastadev.live/", "primary": true },
+          { "label": "GitHub", "url": "https://github.com/athulmenondev/solasta", "primary": false }
+        ]
+      },
+      {
+        "num": "05",
+        "tag": "Web App",
+        "tagColors": "amber",
+        "year": "2024",
+        "color": "#F59E0B",
+        "title": "AIKudumbam",
+        "desc": "A delightfully interactive web application that lovingly simulates a classic Keralite family gathering in the digital age, powered by AI-generated characters.",
+        "tech": ["HTML", "CSS", "JavaScript", "React"],
+        "image": "/assets/aikudumbam.jpg",
+        "links": [
+          { "label": "GitHub", "url": "https://github.com/athulmenondev/AIKudumbam", "primary": true }
+        ]
+      },
+      {
+        "num": "06",
+        "tag": "Static Site",
+        "tagColors": "",
+        "year": "2023",
+        "color": "#6B4CFF",
+        "title": "School Website",
+        "desc": "A user-friendly static website for National Higher Secondary School providing easy access to school information and resources.",
+        "tech": ["HTML", "CSS", "JavaScript"],
+        "image": "/assets/school.png",
+        "links": [
+          { "label": "Live", "url": "https://nationalhss.in/", "primary": true },
+          { "label": "GitHub", "url": "https://github.com/hxri-nxrxyxn/national-web", "primary": false }
+        ]
+      }
+    ]
+  },
+  "services": {
+  "eyebrow": "What I Do",
+  "heading": "Engineering <em style=\"font-style:italic;color:var(--ink-muted)\">secure & scalable systems.</em>",
+  "items": [
+    {
+      "icon": "Globe",
+      "title": "Full-Stack Development",
+      "desc": "Designing and building complete web applications from frontend to backend with clean architecture and production-ready standards.",
+      "skills": ["React & Modern JavaScript", "Node.js & Express", "MongoDB / MariaDB / PostgreSQL"]
+    },
+    {
+      "icon": "Server",
+      "title": "Backend & API Engineering",
+      "desc": "Architecting secure, scalable backend systems with robust authentication, structured databases, and clean RESTful APIs.",
+      "skills": ["JWT Authentication", "REST API Design", "Database Modeling (SQL & NoSQL)"]
+    },
+    {
+      "icon": "Cpu",
+      "title": "System Design & Optimization",
+      "desc": "Improving performance, structuring scalable backends, and building efficient data-driven applications.",
+      "skills": ["Database Design (DBMS)", "API Architecture", "Performance Optimization"]
+    }
+  ]
+},
+  "about": {
+    "profile": {
+      "name": "Athul Menon",
+      "handle": "@athulmenondev",
+      "status": "open to works ✦",
+      "bio": "CS undergraduate building full-stack systems with a focus on security, performance, and clean architecture. Writes React for clarity, engineers backends for scale, and believes software should be fast, correct — and occasionally beautiful."
+    },
+    "info": [
+      { "key": "Location", "val": "Thrissur,Kerala, India" },
+      { "key": "OS", "val": "<span class=\"hl\">Linux</span> / Debian" },
+      { "key": "Editor", "val": "<span class=\"hl\">Antigravity</span> / VS Code" },
+      { "key": "College", "val": "NSS College of Engineering" },
+      { "key": "CGPA", "val": "8.5 / 10.0" }
+    ],
+    "eyebrow": "About the Engineer",
+    "quote": "\"From frontend interactions to backend architecture — I design systems, not just interfaces\"",
+    "paragraphs": [
+      "I'm a dedicated Computer Science undergraduate at NSS College of Engineering with an 8.5 CGPA and a genuine passion for building interfaces that are as thoughtful as they are functional.",
+      "My coursework has given me a solid grounding in <code>Java</code>, <code>Python</code>, and <code>C++</code>, alongside web technologies like <code>HTML</code>, <code>CSS</code>, and <code>JavaScript</code>.",
+      "My practical work spans collaborative projects — from building the Solasta tech-fest platform to designing static sites for schools. I bring strong problem-solving instincts, an eye for detail, and the kind of curiosity that keeps me reaching for the terminal long after the workday ends.",
+      "I'm a quick learner who thrives in teams, adapts to new challenges fast, and is always looking for the next thing to build. Currently open to freelance work and internship opportunities."
+    ],
+    "skills": {
+      "title": "skills.sh",
+      "lines": [
+        { "cmd": "cat languages.txt", "out": "  JavaScript · Python · Java · C++ · HTML · CSS" },
+        { "cmd": "cat tools.txt", "out": "  React · Next.js · Git · Linux · Tailwind" },
+        { "cmd": "whoami", "out": "  Athul S Menon" }
+      ]
+    },
+    "experience": [
+      {
+        "date": "2024",
+        "role": "Frontend Developer",
+        "company": "Solasta — Tech Fest Website",
+        "desc": "Built the annual CS department tech-fest platform with event registration and real-time updates.",
+        "active": true
+      },
+      {
+        "date": "2023",
+        "role": "Web Developer",
+        "company": "National Higher Secondary School",
+        "desc": "Designed and developed a static website providing easy access to school information and resources.",
+        "active": false
+      },
+      {
+        "date": "2023",
+        "role": "CS Undergraduate",
+        "company": "NSS College of Engineering",
+        "desc": "Pursuing Computer Science with a strong foundation in algorithms, systems, and web technologies.",
+        "active": false
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Let's Ship<br><em>Something</em><br>Great.",
+    "sub": {
+      "comment1": "// Currently open to full-time & freelance",
+      "func": "sendEmail(\"athulmenon@gmail.com\");",
+      "comment2": "// Response time: < 24h"
+    },
+    "email": "athulmenon@gmail.com",
+    "links": [
+      {
+        "title": "GitHub",
+        "meta": "@athulmenondev",
+        "url": "https://github.com/athulmenondev",
+        "arrow": "↗"
+      },
+      {
+        "title": "LinkedIn",
+        "meta": "athul-s-menon",
+        "url": "https://www.linkedin.com/in/athul-s-menon-a22857296/",
+        "arrow": "↗"
+      },
+      {
+        "title": "Instagram",
+        "meta": "@linuxid_",
+        "url": "https://www.instagram.com/linuxid_/",
+        "arrow": "↗"
+      }
+    ]
+  },
+  "footer": {
+    "name": "© 2026 Athul Menon",
+    "builtWith": "Built with <span>React,js, Tailwind CSS</span>",
+    "location": "Thrissur, IN · UTC<span>+5:30</span>"
+  }
+}

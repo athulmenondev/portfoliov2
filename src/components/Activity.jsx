@@ -108,11 +108,11 @@ const Activity = ({ data }) => {
             <div className="hm-grid" ref={gridRef} />
             <div className="heatmap-legend">
               <span>Less</span>
-              <div className="legend-cell" style={{ background: '#FFF4DA' }} />
-              <div className="legend-cell" style={{ background: '#FFE5A8' }} />
-              <div className="legend-cell" style={{ background: '#FFD93D' }} />
-              <div className="legend-cell" style={{ background: '#FF6B1A' }} />
-              <div className="legend-cell" style={{ background: '#0A0A0A' }} />
+              <div className="legend-cell" />
+              <div className="legend-cell" />
+              <div className="legend-cell" />
+              <div className="legend-cell" />
+              <div className="legend-cell" />
               <span>More</span>
             </div>
           </motion.div>
